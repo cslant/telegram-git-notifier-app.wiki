@@ -1,0 +1,69 @@
+Please go to check the [Webhook events and payloads documentation of GibHub](https://docs.github.com/en/developers/webhooks-and-events/webhook-events-and-payloads) for more information about events.
+
+A list of event triggers from GitHub is already templated and available in the bot:
+
+- [ ] Branch protection rule events
+- [ ] Check run events
+- [ ] Check suite events
+- [ ] Code scanning alert events
+- [ ] Commit comment events
+- [ ] Content reference events
+- [ ] Create events
+- [ ] Delete events
+- [ ] Deploy key events
+- [ ] Deployment events
+- [ ] Deployment status events
+- [ ] Discussion events
+- [ ] Discussion comment events
+- [ ] Fork events
+- [ ] GitHub App authorization events
+- [ ] Gist events
+- [ ] Gollum events
+- [ ] Installation events
+- [ ] Installation repository events
+- [X] Issue comment events
+- [X] Issue events
+- [ ] Label events
+- [ ] Marketplace events
+- [ ] Member events
+- [ ] Membership events
+- [ ] Meta events
+- [ ] Milestone events
+- [ ] Organization events
+- [ ] Org block events
+- [ ] Package events
+- [ ] Page build events
+- [ ] Personal access token requests events
+- [X] Ping event
+- [ ] Project card events
+- [ ] Project events
+- [ ] Project column events
+- [ ] Project V2 events
+- [ ] Project V2 Item events
+- [ ] Public events
+- [X] Pull request events
+- [X] Pull request review events
+- [ ] Pull request review comment events
+- [ ] Pull request review thread events
+- [X] Push events
+- [ ] Registry package events
+- [ ] Release events
+- [ ] Repository advisory events
+- [ ] Repository events
+- [ ] Repository dispatch events
+- [ ] Repository import events
+- [ ] Repository Rules events
+- [ ] Repository Vulnerability Alert events
+- [ ] Secret scanning alert events
+- [ ] Secret scanning alert location events
+- [ ] Security advisory events
+- [ ] Security and analysis events
+- [ ] Sponsorship events
+- [ ] Star events
+- [ ] Status events
+- [ ] Team events
+- [ ] Team add events
+- [X] Watch events
+- [ ] Workflow dispatch events
+- [X] Workflow job events
+- [X] Workflow run events
